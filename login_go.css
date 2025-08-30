@@ -1,0 +1,54 @@
+body {
+    margin:0;
+    padding:0;
+    text-align: center;
+    justify-content: center;
+    background: url('./download.jpg') no-repeat center center/cover;
+    font-family: Arial, sans-serif;
+}
+
+.head {
+    border: 1px solid black;
+    background-color: green;
+    width: 100%;
+    color: white;
+    padding: 10px 0;
+}
+
+.box1, .box2, .box3, .box4, .box5, .box6, .box7 {
+    display: grid;
+    height: fit-content;
+    margin: 15px auto;
+    max-width: 800px;
+    background-color: white;
+    color: green;
+    border-radius: 15px;
+    padding: 15px;
+}
+
+footer {
+    border: 1px solid black;
+    background-color: green;
+    margin-top: 15px;
+    margin-bottom: 0px;
+    color: white;
+    padding: 10px 0;
+}
+
+button {
+    text-align: center;
+    justify-content: center;
+    background-color: green;
+    margin: 30px 30px;
+    padding: 10px;
+    border-radius: 10px;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.box6, .box7 {
+    background-color: transparent;
+    border: 1px solid black;
+    color: rgb(15, 15, 15);
+}
